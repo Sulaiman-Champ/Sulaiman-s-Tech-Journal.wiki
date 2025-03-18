@@ -7,15 +7,6 @@ This is where the short summary of what was performed in the lab goes.
 * **Third Bullet Point:-** Explanation of the topic
 * **Fourth Bullet Point:-** Explanation of the topic
 
-<!DOCTYPE html>
-<html><head><body>
-<h1>hi</h1>
-<h2>hello</h2>
-<h3>hey</h3>
-
-</body>
-</html>
-
 |First Coloumn | |Second Coloumn|
 |--------------| |--------------|
 |1st Item |      |2nd Item|
