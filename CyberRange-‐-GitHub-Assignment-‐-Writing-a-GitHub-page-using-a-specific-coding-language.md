@@ -18,6 +18,6 @@ In this lab I used some of the basic command-line commands in a Windows 10 VM to
 
 |First Coloumn | |Second Coloumn|
 |--------------| |--------------|
-|1st Item | |2nd Item|
-|3rd Item | |4th Item|
-|5th Item | |6th Item|
+|1st Item |      |2nd Item|
+|3rd Item |      |4th Item|
+|5th Item |      |6th Item|
