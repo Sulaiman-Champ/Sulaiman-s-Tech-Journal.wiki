@@ -1,4 +1,3 @@
-
 # **Name and number of the lab that the tech journal belongs to**
 ## **A short summary of what was performed in the lab**
 This is where the short summary of what was performed in the lab goes. 
