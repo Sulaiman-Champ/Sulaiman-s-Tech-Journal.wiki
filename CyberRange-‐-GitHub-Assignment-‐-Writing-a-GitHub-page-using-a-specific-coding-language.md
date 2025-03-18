@@ -7,8 +7,8 @@ This is where the short summary of what was performed in the lab goes.
 * **Third Bullet Point:-** Explanation of the topic
 * **Fourth Bullet Point:-** Explanation of the topic
 
-|First Coloumn | |Second Coloumn|
-|--------------| |--------------|
-|1st Item |      |2nd Item|
-|3rd Item |      |4th Item|
-|5th Item |      |6th Item|
+| Month    | Savings |
+| -------- | ------- |
+| January  | $250    |
+| February | $80     |
+| March    | $420    |
