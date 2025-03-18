@@ -8,7 +8,6 @@
 <body>
     ## This is going to be the size of the first header. 
     <p> This is the template that I'm going to use for the rest of the tech-journals that I'm going to create for my classes.</p>
-___
 
 
 </body>
