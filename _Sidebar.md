@@ -1,4 +1,4 @@
-# Git and Linux SSH Script Lab - Tech Journal
+# Git and Linux SSH Script Lab
 
 ## Lab Overview
 This lab covers Git version control operations and SSH hardening through automation. We created a script to automate SSH user setup with key-based authentication.
@@ -460,4 +460,4 @@ ssh <user>@<hostname>
 
 ## Conclusion
 
-This lab reinforced the importance of version control and secure authentication methods. Git enables collaborative development and configuration management, while SSH key authentication provides secure, password-less access to remote systems. Automating repetitive tasks with shell scripts improves efficiency and reduces human error.
+This lab taught me how important it is to use Git for tracking changes and SSH keys for secure logins. Git makes it easy to save different versions of my work and share it between computers. SSH keys let me log into servers without typing passwords every time, which is both more secure and more convenient. Writing a script to automate user creation saved time and made sure I did the same steps correctly every time.
