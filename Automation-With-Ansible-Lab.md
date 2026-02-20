@@ -6,18 +6,6 @@ In this lab we set up an Ansible control environment on Ubuntu (controller-sulai
 
 ---
 
-## Environment
-
-| Host | IP | OS |
-|------|----|----|
-| controller-sulaiman | 10.0.5.90 | Ubuntu |
-| ansible01-sulaiman | 10.0.5.91 | Ubuntu |
-| ansible02-sulaiman | 10.0.5.92 | Rocky Linux |
-| mgmt01-sulaiman | 10.0.5.10 | Windows |
-| wks01-sulaiman | 10.0.5.150 | Windows |
-
----
-
 ## Phase 1: Flight Check (Deliverables 1 & 2)
 
 ### SSH from mgmt01 to controller
